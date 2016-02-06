@@ -1,12 +1,13 @@
+##Instructions
 1. Download and open Torchie
-2. Enable 'Torchie functionality' (Touch the little 'Red' toggle button)
-3. Touch 'Enable' button from the permission dialog box. It open 'Accessibility' Settings of Android system
-4. Touch 'Torchie Quick' under 'Services' category.
-5. Touch the toggle button to enable 'Torchie Quick' accessibility service.
-6. Go back to *Torchie* app and touch the *three little dots* at top-right corner
-7. Select 'Settings'
-8. Tweak the settings according to your needs.
-9. Now, Torchie is configured!
+2. Enable **Torchie functionality** (Touch the little **Red** toggle button)
+3. Touch **Enable** button from the permission dialog box. It opens **_Accessibility_** Settings of Android system
+4. Touch **Torchie Quick** under **_Services_** category.
+5. Touch the **toggle** button to enable *Torchie Quick* accessibility service.
+6. Go back to *Torchie* app and touch the **three little dots** at top-right corner
+7. Select **Settings**
+8. *Tweak* the settings according to your needs.
+9. Tada! Torchie is ready!
 
 ![Enable 'Torchie Functionality'](https://torchieapp.files.wordpress.com/2015/11/instruction1.png?w=700)
 
