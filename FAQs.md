@@ -10,9 +10,11 @@ When you press a volume key or a character in HARDWARE keyboard (only), Android 
 
 **Android document clearly mentions:**
 ```
-“…the default software keyboard will never send any key event to any application targeting Jelly Bean or later, and will
- only send events for some presses of the delete and return keys to applications targeting Ice Cream Sandwich or earlier.
-Be aware that other software input methods may never send key events regardless of the version…”
+“…the default software keyboard will never send any key event to any application 
+targeting Jelly Bean or later, and will only send events for some presses of the 
+delete and return keys to applications targeting Ice Cream Sandwich or earlier. 
+Be aware that other software input methods may never send key events regardless 
+of the version…”
 ```
 
 ![Android Developer Docs](https://torchieapp.files.wordpress.com/2015/11/android-doc1.png)
