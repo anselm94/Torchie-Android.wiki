@@ -1,5 +1,9 @@
+![Flow Chart](https://torchieapp.files.wordpress.com/2015/11/diagram1.png)
+
 ##In Lock screen and Screen On
-The 'Torchie Quick' accessibility service captures 'Key Events' and filters that of 'Volume Keys'. By doing `and` operation, toggle torch function is called.
+The 'Torchie Quick' accessibility service captures 'Key Events' and filters that of 'Volume Keys'. By doing `&` operation, toggle torch function is called. See [`VolumeKeyManager.java`](https://github.com/anselm94/Torchie-Android/blob/master/app/src/main/java/in/blogspot/anselmbros/torchie/manager/VolumeKeyManager.java)
 
 ##In Screen Off
-At screen off, 'Torchie Quick' starts playing a *zero-volume music* to keep the processor awake. Then, by listening to volume changes (not the key presses), toggle torch function is called
+At screen off, 'Torchie Quick' starts playing a *zero-volume music* to keep the processor awake. Then, by listening to volume changes (not the key presses), toggle torch function is called. See [`VolumeRockerManager.java`](https://github.com/anselm94/Torchie-Android/blob/master/app/src/main/java/in/blogspot/anselmbros/torchie/manager/VolumeRockerManager.java)
+
+[MainActivity]: https://www.google.com
