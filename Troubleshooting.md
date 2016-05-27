@@ -1,7 +1,7 @@
 ###1. Torchie functionality (holding volume buttons to turn on torch) is not working!
 Please check if the following steps help!
 
-  + Check if **Torchie Quick** is running, by looking at the status as shown below.If the toggle button next to *Torchie functionality* is red, then *Torchie Quick* is not running. You need to [(re)enable **'Torchie Quick' Accessibility service**](https://github.com/anselm94/Torchie-Android/wiki/How-to-use%3F)
+  + Check if **Torchie Quick** accessibility service is running, by looking at the status as shown below.If the toggle button next to *Torchie functionality* is red, then *Torchie Quick* is not running. You need to [(re)enable **'Torchie Quick' Accessibility service**](https://github.com/anselm94/Torchie-Android/wiki/How-to-use%3F)
 
 ![Check 'Torchie Quick' Accessibility Service is running](https://torchieapp.files.wordpress.com/2015/11/status-check.png?w=247&h=151)
 
@@ -13,7 +13,7 @@ Please check if the following steps help!
 
 ![Check Flash](https://torchieapp.files.wordpress.com/2015/11/flash_working.png?w=177&h=177)
 
-  + If you are using a **Android 6.+ (Marshmallow or above)** and trying to use in 'Screen Off' the functionality works weird! Pressing single volume button alternatively (Vol+ and then Vol- vice versa) will turn on/off torch. This happens because Android changed the way how 'volume change' works in Android 6.0 or above :cry:
+  + If you are using **Android 6.+ (Marshmallow or above)** and trying to use in 'Screen Off' the functionality works weird! Pressing single volume button alternatively (Vol+ and then Vol- vice versa) will turn on/off torch. This happens, because Android changed the way how 'volume change' works in Android 6.0 or above :cry:
 
   + For **Samsung Touchwiz** users- *Torchie Quick* Accessibility Service is killed by the system if *Ultra Power Saving Mode* is enabled. So, you should re-enable.
 
