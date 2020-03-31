@@ -1,7 +1,8 @@
-#Torchie Wiki
+# Torchie Wiki
 
 
-##Contents
+## Contents
+
   1. Learn
     + [How to use?](https://github.com/anselm94/Torchie-Android/wiki/How-to-use%3F)
     + [How does Torchie work?](https://github.com/anselm94/Torchie-Android/wiki/How-does-Torchie-work%3F)
